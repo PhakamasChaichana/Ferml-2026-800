@@ -1,0 +1,22 @@
+{
+  "accuracy_percent": {
+    "baseline": 64.33546949010866,
+    "efficientnet_b0": 71.1340206185567,
+    "difference": 6.7985511284480395
+  },
+  "macro_precision": {
+    "baseline": 0.6434329956118977,
+    "efficientnet_b0": 0.7108568141306881,
+    "difference": 0.06742381851879042
+  },
+  "macro_recall": {
+    "baseline": 0.6298735421217296,
+    "efficientnet_b0": 0.6998602966078805,
+    "difference": 0.06998675448615088
+  },
+  "macro_f1": {
+    "baseline": 0.6354111823172751,
+    "efficientnet_b0": 0.7043771891020557,
+    "difference": 0.0689660067847806
+  }
+}

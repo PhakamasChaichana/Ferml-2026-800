@@ -1,0 +1,27 @@
+# Local datasets and model weights
+dataset/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.csv
+*.parquet
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Experiment reports are intentionally included in reports/

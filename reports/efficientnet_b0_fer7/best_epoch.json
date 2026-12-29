@@ -1,0 +1,8 @@
+{
+  "selection_metric": "val_macro_f1",
+  "best_epoch": 40,
+  "epochs_recorded": 100,
+  "validation_macro_f1": 0.6942349500890553,
+  "validation_accuracy_percent": 70.35385901365282,
+  "validation_loss": 1.8201467487976624
+}
