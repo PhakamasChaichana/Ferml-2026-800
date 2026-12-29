@@ -2,6 +2,10 @@
 
 Training and evaluation code for a five-convolution CNN baseline and an EfficientNet-B0 fine-tuning experiment on the seven-class FER-2013 dataset.
 
+## Weekly work
+
+See the [weekly summaries and supporting material](docs/weekly/README.md) for Work 1, Work 2 and the group presentation.
+
 ## Results
 
 Both checkpoints were selected using validation macro F1 and evaluated on the same 3,589-image PrivateTest split. Precision, recall and F1 are macro averages.
